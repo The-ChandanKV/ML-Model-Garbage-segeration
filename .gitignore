@@ -1,0 +1,36 @@
+# Datasets (too large for git)
+datasets/
+dataset/
+
+# Model files (large binaries)
+*.tflite
+*.keras
+*.h5
+garbage_classifier_savedmodel/
+best_model*.keras
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.temp
